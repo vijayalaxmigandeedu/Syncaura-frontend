@@ -1,0 +1,14 @@
+package collections;
+import java.util.ArrayList;
+import java.util.Collections;
+
+
+public class Studentuserlog {
+	public static void main(String[] args) {
+		ArrayList<Bike> al=new ArrayList<Bike>();
+		
+		al.add(new Bike ("tvs",115000));
+		al.add(new Bike("bajaj",95000));
+		al.add(new Bike("Royal enfield",315000));
+		al.add(new Bike("r15",225000));
+}

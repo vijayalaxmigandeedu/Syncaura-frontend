@@ -1,0 +1,28 @@
+package collections;
+
+public class Bike {
+public class  Bikeblueprint implements Comparable <Bikeblueprint>{
+	String brand;
+	double price;
+	public Bikeblueprint(String brand,double price) {
+		super();
+		this.brand=brand;
+		this.price=price;
+		}
+	@Override
+	public String toString() {
+		return "Bikeblueprint [brand=" + brand + ", price=" + price + "]";
+	}
+	public int compareTo(Bikeblueprint b) {
+		if(this.price>b.price) {
+			return -50;
+			}
+		if(this.price<b.price) {
+			return 80;
+			
+	}
+		return 0;
+	}
+	
+}
+}

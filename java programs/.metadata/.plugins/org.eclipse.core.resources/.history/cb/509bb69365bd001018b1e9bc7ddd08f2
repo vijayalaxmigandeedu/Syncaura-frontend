@@ -1,0 +1,18 @@
+package collections;
+import java.util.ArrayList;
+import java.util.Collections;
+public class StudentLambda {
+public static void main(String[] args) {
+	String name;
+	int id;
+	double marks;
+	int rank;
+	public Student(String name,int id,double marks) {
+		super();
+		this.name=name;
+		this.id=id;
+		this.marks=marks;
+		} 	
+	to
+}
+}

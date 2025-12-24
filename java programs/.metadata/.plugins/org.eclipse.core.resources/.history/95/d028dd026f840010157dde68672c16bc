@@ -1,0 +1,20 @@
+package methods;
+import java.util.scanner;
+public class squareparascanner {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("Enter side a");
+		double a=sc.nextDouble();
+		double area=area(a*a);
+		double parameter=parameter(4* a);
+		System.out.println("Area:"+area);
+		System.out.println("parameter:"+parameter);
+		}
+	public static double area(a*a) {
+		return(side a*side a);
+	}
+	public static double parameter(4*a) {
+		return(4*side a);
+	}
+}
+

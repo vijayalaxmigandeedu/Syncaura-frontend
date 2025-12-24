@@ -1,0 +1,13 @@
+package collections;
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class Student {
+public static void main(String[] args) {
+	String name;
+	int id;
+	int marks;
+	int rank;
+	
+\}
+}

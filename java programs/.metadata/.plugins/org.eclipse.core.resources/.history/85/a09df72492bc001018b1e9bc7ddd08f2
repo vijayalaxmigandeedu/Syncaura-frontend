@@ -1,0 +1,9 @@
+package collections;
+
+public class Studentuserlog
+	String name;
+	int id;
+	int marks;
+	int rank;
+	
+}

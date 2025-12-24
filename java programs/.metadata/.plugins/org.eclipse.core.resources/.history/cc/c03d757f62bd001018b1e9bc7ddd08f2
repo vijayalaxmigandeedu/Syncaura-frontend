@@ -1,0 +1,19 @@
+package collections;
+
+public class UserLambda {
+public static void main(String[] args) {
+	System.out.println("main starts");
+//	DemoLambda d=(int n)->{
+//		system.out.println("demolambda implements");
+//		System.out.println(n);
+//		System.out.println("hai");
+//		};
+//		System.out.println(d);
+//		System.out.println(10);
+		DemoLamda d=(x,y)->{
+			System.out.println(x+y);
+		};
+		d.add(40,50);
+	
+}
+}

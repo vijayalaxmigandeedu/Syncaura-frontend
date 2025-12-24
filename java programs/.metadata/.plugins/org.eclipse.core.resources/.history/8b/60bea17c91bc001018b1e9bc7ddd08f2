@@ -1,0 +1,17 @@
+package collections;
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class Student {
+public static void main(String[] args) {
+	ArrayList<Student> al=new ArrayList<Student>();
+	al.add(new Student("A1",123,800));
+	al.add(new Student("A2",321,0));
+	al.add(new Student("krish",123,800));
+	al.add(new Student("krish",123,800));
+	al.add(new Student("krish",123,800));
+	al.add(new Student("krish",123,800));
+	al.add(new Student("krish",123,800));
+	
+	}
+}

@@ -1,0 +1,10 @@
+package collections;
+
+public class UserLambda {
+public static void main(String[] args) {
+	System.out.println("main starts");
+	DemoLambda d=(int n)->{
+		system.out.println("demolambda")
+	}
+}
+}

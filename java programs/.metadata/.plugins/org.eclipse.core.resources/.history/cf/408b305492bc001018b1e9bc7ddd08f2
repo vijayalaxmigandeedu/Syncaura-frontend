@@ -1,0 +1,12 @@
+package collections;
+import java.util.ArrayList;
+import java.util.Collections;
+
+public class Studentuserlogic {
+	
+	String name;
+	int id;
+	int marks;
+	int rank;
+	
+}

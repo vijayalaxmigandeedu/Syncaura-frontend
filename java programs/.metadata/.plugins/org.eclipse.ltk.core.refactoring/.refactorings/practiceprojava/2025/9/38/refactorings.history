@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;recursionprograms.Perfectnum&apos; to &apos;Strongnum&apos;&#x0D;&#x0A;- Original project: &apos;practiceprojava&apos;&#x0D;&#x0A;- Original element: &apos;recursionprograms.Perfectnum&apos;&#x0D;&#x0A;- Renamed element: &apos;recursionprograms.Strongnum&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Perfectnum&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;recursionprograms{Perfectnum.java[Perfectnum" matchStrategy="1" name="Strongnum" qualified="false" references="true" similarDeclarations="false" stamp="1758342519130" textual="false" version="1.0"/>
+</session>

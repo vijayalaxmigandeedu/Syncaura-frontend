@@ -1,0 +1,6 @@
+package collections;
+
+public class Studentuserlogic implements comparable <Student>{
+	String name;
+	int id;
+}

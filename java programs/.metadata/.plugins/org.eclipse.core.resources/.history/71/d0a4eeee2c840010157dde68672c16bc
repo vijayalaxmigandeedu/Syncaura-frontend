@@ -1,0 +1,28 @@
+package methods;
+
+import java.util.Scanner;
+public class Trainglenonparascanner {
+	Scanner sc=new Scanner(System.in);
+	double area() {
+	System.out.println("Enter base of triangle");
+	double base=sc.nextDouble();
+	System.out.println("Enter height of triangle");
+	double height=sc.nextDouble();
+	return(0.5*base*height);
+	}
+	double parameter() {
+		System.out.println("Enter side a:");
+		double a=sc.nextDouble();
+		System.out.println("Enter side b:");
+		double b=sc.nextDouble();
+		System.out.println("Enter side c:");
+		double c=sc.nextDouble();
+		return(a+b+c);
+	}
+	public static void main(String[] args) {
+		double area=area();
+		System.out.println("Area of traingle="+area);
+		double parameter=t.parameter();
+		System.out.println("perimeter of traingle="+perimeter);
+	}
+}

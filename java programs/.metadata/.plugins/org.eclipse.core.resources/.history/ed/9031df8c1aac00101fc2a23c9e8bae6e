@@ -1,0 +1,8 @@
+package arrays;
+
+public class Arrayfibonacciele {
+public static void main(String[] args) {
+	int a[]= {3,4,9,5,7,0,10};
+	
+}
+}

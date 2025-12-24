@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;collections.Userlogicbike&apos; to &apos;Bike&apos;&#x0D;&#x0A;- Original project: &apos;part2&apos;&#x0D;&#x0A;- Original element: &apos;collections.Userlogicbike&apos;&#x0D;&#x0A;- Renamed element: &apos;collections.Bike&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Userlogicbike&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;collections{Userlogicbike.java[Userlogicbike" matchStrategy="1" name="Bike" qualified="false" references="true" similarDeclarations="false" stamp="1762519669250" textual="false" version="1.0"/>
+</session>

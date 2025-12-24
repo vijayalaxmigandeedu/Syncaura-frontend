@@ -1,0 +1,9 @@
+package collections;
+
+public class Studentuserlogic implements com
+	String name;
+	int id;
+	int marks;
+	int rank;
+	
+}

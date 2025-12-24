@@ -1,0 +1,16 @@
+package methods;
+
+import java.util.Scanner;
+
+public class Traingleparascanner {
+public static void main(String[] args) {
+	scanner sc=new scanner(system.in);
+	System.out.println("Enter radious");
+	double r=sc.nextDouble();
+	double area=area(r);
+	System.out.println("Area :"+area);
+	}
+public static double area (double r) {
+	return Math.PI*r*r;
+}
+}
